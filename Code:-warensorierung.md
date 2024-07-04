@@ -1,7 +1,7 @@
 Funktionen:
 
 * void exitFunction(char error)
-* int setUoWiFi()
+* int setUpWiFi()
 * void startUpScale()
 * void setup()
 
