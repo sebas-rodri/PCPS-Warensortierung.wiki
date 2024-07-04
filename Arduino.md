@@ -1,5 +1,5 @@
 in /arduino
 
-[communication.h](Header: communication)
+communication.h
 
-[warensortierung.ino](Code: warensortierung)
+warensortierung.ino
