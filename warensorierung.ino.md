@@ -4,7 +4,7 @@ Functions:
 
 [[_TOC_]]
 
-## `char* assembleData(char message, float weight)`
+## `char *assembleData(char message, float weight)`
 
 Assembling a string to send to the Raspberry Pi from a message and a weight.
 
@@ -14,7 +14,7 @@ Assembling a string to send to the Raspberry Pi from a message and a weight.
 
 **Returns:** the message and weight assembled into a string. Example: "1/ 059"
 
-## `int setUpWiFi()`
+## `void setUpWiFi()`
 
 Set up the Wi-Fi connection to the Raspberry Pi.
 
@@ -32,7 +32,7 @@ Reads out the scale.
 
 **Returns:** weight on the scale in gram.
 
-## `int lightBarrier()`
+## `void lightBarrier()`
 
 Checks the light barriers. If a barrier is blocked, send the appropriate message to the Raspberry Pi and listen for further instruction.
 
@@ -42,27 +42,30 @@ Sorting the package into the right box (Box 1 with least weight)
 
 **Returns:** number of box (1 or 2) or terminates program with error.
 
-## `void assignThreshold()`
+## `void assignThreshold(char *message)`
 
 Declare the threshold for sorting the packages.
 
 **Parameters:**
 - `message`: is the string from which the threshold is to be read.
 
-## `void sendData(char* message)`
+## `void sendData(char *message)`
 
 Send Data over TCP connection to Raspberry Pi.
 
 **Parameters:**
 - `message`: is the data to be send.
 
-## `char* receiveData()`
+## `void receiveData()`
 
 Listen for incoming connection requests on port 80 and receive messages.
 
-## `void handleRequest()`
+## `void handleRequest(char *message)`
 
 Decipher the message received from Raspberry Pi. Handle requests accordingly.
+
+**Parameters:**
+- `message`: is the request to be handled.
 
 ## `void loop()`
 
