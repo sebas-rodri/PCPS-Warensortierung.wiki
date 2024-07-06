@@ -1,4 +1,4 @@
-![warensortierung_flussdiagramm](uploads/12e43c71039e32e89d00e98457527e6c/warensortierung_flussdiagramm.png)
+![warensortierung_flussdiagramm](uploads/c7c635ce8e2e129f61d52be96c99d678/warensortierung_flussdiagramm.png)
 
 Functions:
 
