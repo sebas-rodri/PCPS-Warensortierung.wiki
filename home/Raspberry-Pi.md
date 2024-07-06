@@ -1,3 +1,5 @@
+![Raspberry_Pi_Flussdiagramm.png](uploads/b1c6cec9d0f0e144c67cde112e9bf15b/Raspberry_Pi_Flussdiagramm.png)
+
 Files on the Raspberry Pi:
 
 [[_TOC_]]
