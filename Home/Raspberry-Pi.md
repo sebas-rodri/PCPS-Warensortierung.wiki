@@ -11,7 +11,8 @@ Files on the Raspberry Pi:
 - src/
   * database.py
   * handleRequest.py
-- Dockerfile
+- Dockerfile  
+  Creates a docker container handling the control of the robot.
 
 ## raspi-robot
 
