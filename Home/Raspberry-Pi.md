@@ -12,7 +12,7 @@ Files on the Raspberry Pi:
   * database.py
   * handleRequest.py
 - Dockerfile  
-  Creates a docker container handling the control of the robot.
+  Creates a docker container handling ???.
 
 ## raspi-robot
 
@@ -20,9 +20,11 @@ Files on the Raspberry Pi:
   * arduino_commands.py
   * handleRequest.py
   * robot_functions.py
-- Dockerfile
+- Dockerfile  
+  Creates a docker container handling the control of the robot.
 - rc.local
-- requirements.txt
+- requirements.txt  
+  Required libraries to execute code in this docker.
 
 ## raspi-webserver
 
@@ -38,5 +40,7 @@ Files on the Raspberry Pi:
   * session.py
   * webserver.html
   * webserver.py
-- Dockerfile
-- requirements.txt
+- Dockerfile  
+  Creates a docker container handling the webserver and the frontend???.
+- requirements.txt  
+  Required libraries to execute code in this docker.
