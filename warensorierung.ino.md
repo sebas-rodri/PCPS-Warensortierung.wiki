@@ -4,25 +4,21 @@ Functions:
 
 [[_TOC_]]
 
-## int setUpWiFi()
+## char* assembleData(char message, float weight)
 
 Assembling a string to send to the Raspberry Pi from a message and a weight.
-Parameters
 
-message
-is either a number representing a command or a character representing an error message.
+Parameters: 
+- message: is either a number representing a command or a character representing an error message.
+- weight: is the weight of the packet.
 
-weight
-is the weight of the packet.
-Returns
+Returns: the message and weight assembled into a string. Example: "1/ 059"
 
-the message and weight assembled into a string. Example: "1/ 059"
+## int setUpWiFi()
 
 ## void startUpScale()
 
 ## void setup()
-
-## char* assembleData(char message, float weight)
 
 ## float scale()
 
