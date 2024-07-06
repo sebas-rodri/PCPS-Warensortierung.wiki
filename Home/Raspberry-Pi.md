@@ -9,17 +9,19 @@ Files on the Raspberry Pi:
 ## raspi-backend
 
 - src/
-  * database.py
-  * handleRequest.py
+  * [[database.py|Home/Raspberry-Pi/database.py]]
+  * [[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]
 - Dockerfile  
   Creates a docker container handling ???.
 
 ## raspi-robot
 
 - src/
-  * arduino_commands.py
+  * arduino_commands.py  
+    Define commands that can be received from the Arduino.
   * handleRequest.py
-  * robot_functions.py
+  * robot_functions.py  
+    Movements of the robot.
 - Dockerfile  
   Creates a docker container handling the control of the robot.
 - rc.local
@@ -30,16 +32,22 @@ Files on the Raspberry Pi:
 
 - src/
   * db/
-    * database.db
+    * database.db  
+      Actual database.
   * scripts/
-    * main.js
+    * main.js  
+      ???
   * static/css/
-    * style.css
+    * style.css  
+      ???
   * templates/
-    * index.html
-  * session.py
-  * webserver.html
-  * webserver.py
+    * index.html  
+      ???
+  * session.py  
+    ???
+  * webserver.html  
+    ???
+  * webserver.py ???
 - Dockerfile  
   Creates a docker container handling the webserver and the frontend???.
 - requirements.txt  
