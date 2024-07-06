@@ -42,7 +42,7 @@ Sorting the package into the right box (Box 1 with least weight)
 
 **Returns:** number of box (1 or 2) or terminates program with error.
 
-## `assignThreshold`
+## `void assignThreshold()`
 
 Declare the threshold for sorting the packages.
 
