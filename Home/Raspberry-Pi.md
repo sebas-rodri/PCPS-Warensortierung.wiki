@@ -9,8 +9,8 @@ Files on the Raspberry Pi:
 ## raspi-backend
 
 - src/
-  * [[database.py|Home/Raspberry-Pi/database.py]] ???
-  * [[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]] ???
+  * **[[database.py|Home/Raspberry-Pi/database.py]]** ???
+  * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]** ???
 - **Dockerfile**  
   Creates a docker container handling ???.
 
@@ -19,7 +19,7 @@ Files on the Raspberry Pi:
 - src/
   * **arduino_commands.py**  
     Define commands that can be received from the Arduino.
-  * [[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_robot)]] ???
+  * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_robot)]]** ???
   * **robot_functions.py**  
     Movements of the robot.
 - **Dockerfile**  
@@ -47,7 +47,7 @@ Files on the Raspberry Pi:
     ???
   * **webserver.html**  
     ???
-  * [[webserver.py|Home/Raspberry-Pi/webserver.py]] ???
+  * **[[webserver.py|Home/Raspberry-Pi/webserver.py]]** ???
 - **Dockerfile**  
   Creates a docker container handling the webserver and the frontend???.
 - **requirements.txt**  
