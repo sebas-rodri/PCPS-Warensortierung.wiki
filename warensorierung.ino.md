@@ -8,11 +8,11 @@ Functions:
 
 Assembling a string to send to the Raspberry Pi from a message and a weight.
 
-Parameters: 
-- message: is either a number representing a command or a character representing an error message.
-- weight: is the weight of the packet.
+**Parameters:** 
+- `message`: is either a number representing a command or a character representing an error message.
+- `weight`: is the weight of the packet.
 
-Returns: the message and weight assembled into a string. Example: "1/ 059"
+**Returns:** the message and weight assembled into a string. Example: "1/ 059"
 
 ## `int setUpWiFi()`
 
@@ -30,7 +30,7 @@ This code runs once on start up of the Arduino. The sensors are declared and all
 
 Reads out the scale.
 
-Returns: weight on the scale in gram.
+**Returns:** weight on the scale in gram.
 
 ## `int lightBarrier()`
 
@@ -40,21 +40,21 @@ Checks the light barriers. If a barrier is blocked, send the appropriate message
 
 Sorting the package into the right box (Box 1 with least weight)
 
-Returns: number of box (1 or 2) or terminates program with error.
+**Returns:** number of box (1 or 2) or terminates program with error.
 
 ## `assignThreshold`
 
 Declare the threshold for sorting the packages.
 
-Parameters:
-- message: is the string from which the threshold is to be read.
+**Parameters:**
+- `message`: is the string from which the threshold is to be read.
 
 ## `void sendData(char* message)`
 
 Send Data over TCP connection to Raspberry Pi.
 
-Parameters
-- message: is the data to be send.
+**Parameters:**
+- `message`: is the data to be send.
 
 ## `char* receiveData()`
 
