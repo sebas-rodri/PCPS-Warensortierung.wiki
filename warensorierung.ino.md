@@ -40,7 +40,7 @@ Checks the light barriers. If a barrier is blocked, send the appropriate message
 
 Sorting the package into the right box (Box 1 with least weight)
 
-**Returns:** number of box (1 or 2) or terminates program with error.
+**Returns:** number of box (1 or 2) or sends an error message.
 
 ## `void assignThreshold(char *message)`
 
