@@ -14,20 +14,56 @@ Parameters:
 
 Returns: the message and weight assembled into a string. Example: "1/ 059"
 
-## int setUpWiFi()
+## `int setUpWiFi()`
 
-## void startUpScale()
+Set up the Wi-Fi connection to the Raspberry Pi.
 
-## void setup()
+## `void startUpScale()`
 
-## float scale()
+Start up the scale.
 
-## int lightBarrier()
+## `void setup()`
 
-## char sorting()
+This code runs once on start up of the Arduino. The sensors are declared and all set up functions are called.
 
-## void sendData(char* message)
+## `float scale()`
 
-## char* receiveData()
+Reads out the scale.
 
-## void loop()
+Returns: weight on the scale in gram.
+
+## `int lightBarrier()`
+
+Checks the light barriers. If a barrier is blocked, send the appropriate message to the Raspberry Pi and listen for further instruction.
+
+## `char sorting()`
+
+Sorting the package into the right box (Box 1 with least weight)
+
+Returns: number of box (1 or 2) or terminates program with error.
+
+## `assignThreshold`
+
+Declare the threshold for sorting the packages.
+
+Parameters:
+- message: is the string from which the threshold is to be read.
+
+## `void sendData(char* message)`
+
+Send Data over TCP connection to Raspberry Pi.
+
+Parameters
+- message: is the data to be send.
+
+## `char* receiveData()`
+
+Listen for incoming connection requests on port 80 and receive messages.
+
+## `void handleRequest()`
+
+Decipher the message received from Raspberry Pi. Handle requests accordingly.
+
+## `void loop()`
+
+After the start up, this is the function that's actually run. It runs on a loop.
