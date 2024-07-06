@@ -1,21 +1,13 @@
-**Projekt: Warensortierung** 
+**Project: Sorting Goods**
 
-Sortiere Pakete bis 500g nach ihrem Gewicht in zwei Boxen.
+Sort packages up to 500g by their weight into two boxes.
 
-[[_TOC_]]
+Sketch of the set up:
 
-## Arduino
+Diagram of data and package movement:
 
-webserver.io
+![communication](uploads/cfc8702505e58db6827ff823d16006b2/communication.png)
 
-communication.h
+More about the [[Arduino|Home/Arduino]].
 
-## Raspberry Pi
-
-.gitlab-ci.yml
-
-raspi-robot
-
-raspi-webserver
-
-raspi-backend
+More about the [[Raspberry Pi|Home/Raspberry-Pi]]
