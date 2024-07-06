@@ -4,51 +4,51 @@ Files on the Raspberry Pi:
 
 [[_TOC_]]
 
-## .gitlab-ci.yml
+## **.gitlab-ci.yml**
 
 ## raspi-backend
 
 - src/
-  * [[database.py|Home/Raspberry-Pi/database.py]]
-  * [[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]
-- Dockerfile  
+  * [[database.py|Home/Raspberry-Pi/database.py]] ???
+  * [[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]] ???
+- **Dockerfile**  
   Creates a docker container handling ???.
 
 ## raspi-robot
 
 - src/
-  * arduino_commands.py  
+  * **arduino_commands.py**  
     Define commands that can be received from the Arduino.
-  * handleRequest.py
-  * robot_functions.py  
+  * [[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_robot)]] ???
+  * **robot_functions.py**  
     Movements of the robot.
-- Dockerfile  
+- **Dockerfile**  
   Creates a docker container handling the control of the robot.
-- rc.local
-- requirements.txt  
+- **rc.local** kann weg oder?
+- **requirements.txt**  
   Required libraries to execute code in this docker.
 
 ## raspi-webserver
 
 - src/
   * db/
-    * database.db  
+    * **database.db**  
       Actual database.
   * scripts/
-    * main.js  
-      ???
+    * **main.js**  
+      ??? ist leer
   * static/css/
-    * style.css  
+    * **style.css**  
       ???
   * templates/
-    * index.html  
+    * **index.html**  
       ???
-  * session.py  
+  * **session.py**  
     ???
-  * webserver.html  
+  * **webserver.html**  
     ???
-  * webserver.py ???
-- Dockerfile  
+  * [[webserver.py|Home/Raspberry-Pi/webserver.py]] ???
+- **Dockerfile**  
   Creates a docker container handling the webserver and the frontend???.
-- requirements.txt  
+- **requirements.txt**  
   Required libraries to execute code in this docker.
