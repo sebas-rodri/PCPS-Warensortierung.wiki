@@ -13,11 +13,6 @@ communication.h
 ## Raspberry Pi
 
 .gitlab-ci.yml
-
-[TOC]
-
-# raspi-robot
-
-# raspi-webserver
-
-# raspi-backend
+raspi-robot
+raspi-webserver
+raspi-backend
