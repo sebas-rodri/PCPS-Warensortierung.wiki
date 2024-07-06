@@ -1,1 +1,0 @@
-Definition von Variablen und Funktionen zur Kommunikation mit dem RaspberryPi
