@@ -1,4 +1,4 @@
-in /arduino 
+Files on the Arduino:
 
-* communication.h
-* warensortierung.ino
+- communication.h
+- [[warensortierung.ino|Arduino/warensortierung.ino]]
