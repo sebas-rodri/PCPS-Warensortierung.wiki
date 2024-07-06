@@ -4,7 +4,7 @@ Functions:
 
 [[_TOC_]]
 
-## char* assembleData(char message, float weight)
+## `char* assembleData(char message, float weight)`
 
 Assembling a string to send to the Raspberry Pi from a message and a weight.
 
