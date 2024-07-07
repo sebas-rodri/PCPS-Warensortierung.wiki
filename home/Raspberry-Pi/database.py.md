@@ -25,7 +25,7 @@ Inserts data into the 'packets' table and the 'archive' table.
 
 ## `getById(self, packet_id)`
 
-Fetches one packet by id.
+Fetches one packet by ID.
 
 **Parameters:**
 - `packet_id` (int): The ID of the packet to fetch.
