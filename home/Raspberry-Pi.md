@@ -1,4 +1,4 @@
-![Raspberry_Pi_Flussdiagramm](uploads/aec1474cbae43e55e64bb3ab35bb391d/Raspberry_Pi_Flussdiagramm.png)
+![Raspberry_Pi_Flussdiagramm](uploads/95c0bcc0b3d558c62e0b80bb64a9b609/Raspberry_Pi_Flussdiagramm.png)
 
 Files on the Raspberry Pi:
 
@@ -21,8 +21,6 @@ Builds and executes the dockers raspi-backend and raspi-webserver.
 ## raspi-robot
 
 - src/
-  * **arduino_commands.py**  
-    Define commands that can be received from the Arduino.
   * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_robot)]]**  
     Receives messages from raspi-backend docker and forwards commands to the robot.
   * **robot_functions.py**  
