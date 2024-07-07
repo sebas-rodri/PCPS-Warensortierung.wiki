@@ -10,7 +10,7 @@ Files on the Raspberry Pi:
 
 - src/
   * **[[database.py|Home/Raspberry-Pi/database.py]]**  
-    Editing the database.
+    Manages SQLite database operations.
   * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]** ???
 - **Dockerfile**  
   Creates a docker container handling ???.
