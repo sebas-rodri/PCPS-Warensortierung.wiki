@@ -1,3 +1,5 @@
+Manages SQLite database operations.
+
 [[_TOC_]]
 
 # Functions:
