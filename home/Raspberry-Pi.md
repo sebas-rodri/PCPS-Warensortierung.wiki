@@ -9,7 +9,7 @@ Files on the Raspberry Pi:
 ## raspi-backend
 
 - src/
-  * **[[database.py|Home/Raspberry-Pi/database.py]]** 
+  * **[[database.py|Home/Raspberry-Pi/database.py]]**  
     Editing the database.
   * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]** ???
 - **Dockerfile**  
