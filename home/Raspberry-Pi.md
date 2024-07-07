@@ -21,7 +21,8 @@ Files on the Raspberry Pi:
 - src/
   * **arduino_commands.py**  
     Define commands that can be received from the Arduino.
-  * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_robot)]]** ???
+  * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_robot)]]**  
+    Receives messages from raspi-backend docker and forwards commands to the robot.
   * **robot_functions.py**  
     Movements of the robot.
 - **Dockerfile**  
