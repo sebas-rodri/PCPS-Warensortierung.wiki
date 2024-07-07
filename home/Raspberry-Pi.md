@@ -43,7 +43,7 @@ Builds and executes the dockers raspi-backend, raspi-robot and
     * **index.html**  
       Website (includes CSS and Java Script).
   * **session.py**  
-    ???
+    Object, that saves the current session.
   * **webserver.html**  
     Design of the frontend.
   * **webserver.py**  
