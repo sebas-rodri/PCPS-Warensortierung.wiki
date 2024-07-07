@@ -66,7 +66,7 @@ Set a new threshold. Send fitting message to raspi-backend.
 
 Decode and handle incoming commands.
 
-## **Parameters:**
+**Parameters:**
 - `message`: Message to be decoded.
 
 ## `start_server(self)`:
