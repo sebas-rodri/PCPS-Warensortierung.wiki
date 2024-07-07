@@ -1,8 +1,8 @@
+[[_TOC_]]
+
 ![handleRequest_backend](uploads/e40d2bc347054c467a9f4c3c6caaa3b0/handleRequest_backend.png)
 
-### Functions:
-
-[[_TOC_]]
+# Functions:
 
 ## `__init__(self, host='localhost', port=8000)`
 
