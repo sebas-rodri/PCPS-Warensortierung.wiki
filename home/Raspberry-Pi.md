@@ -29,7 +29,6 @@ Builds and executes the dockers raspi-backend, raspi-robot and
     Movements of the robot.
 - **Dockerfile**  
   Creates a docker container handling the control of the robot.
-- **rc.local** kann weg oder?
 - **requirements.txt**  
   Required libraries to execute code in this docker.
 
@@ -43,7 +42,7 @@ Builds and executes the dockers raspi-backend, raspi-robot and
     * **index.html**  
       Website (includes CSS and Java Script).
   * **session.py**  
-    Object, that saves the current session.
+    Object that saves the data of the current session.
   * **webserver.html**  
     Design of the frontend.
   * **webserver.py**  
