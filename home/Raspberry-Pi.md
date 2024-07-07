@@ -49,7 +49,7 @@ Files on the Raspberry Pi:
   * **session.py**  
     ???
   * **webserver.html**  
-    ???
+    Design of the frontend.
   * **webserver.py**  
     Receives messages from raspi-backend docker and prints them on the website accordingly.
 - **Dockerfile**  
