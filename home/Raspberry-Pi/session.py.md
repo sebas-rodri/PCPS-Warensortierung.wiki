@@ -17,7 +17,7 @@ This file declares an object "Session" with following variables and functions:
 
 ## `start_pause(self)`
 
-Start or pause current session.
+Starts or pauses current session.
 
 ## `increment_box1(self)`
 
@@ -29,7 +29,7 @@ Increments the number of packages in second box.
 
 ## `send_message(self, message, host, port)`
 
-Send a message.
+Sends a message.
 
 **Parameters:**
 
