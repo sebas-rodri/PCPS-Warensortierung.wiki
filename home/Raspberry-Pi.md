@@ -6,6 +6,8 @@ Files on the Raspberry Pi:
 
 ## **.gitlab-ci.yml**
 
+Builds and executes the dockers raspi-backend, raspi-robot and
+
 ## raspi-backend
 
 - src/
