@@ -1,8 +1,8 @@
+[[_TOC_]]
+
 ![handleRequest_robot](uploads/ddd7c64480e4e039947fa6dc5fe531f1/handleRequest_robot.png)
 
-### Functions:
-
-[[_TOC_]]
+# Functions:
 
 ## `__init__(self, host, port)`
 
