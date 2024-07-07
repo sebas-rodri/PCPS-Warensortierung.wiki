@@ -40,7 +40,7 @@ Builds and executes the dockers raspi-backend and raspi-webserver.
   * **[[session.py|home/Raspberry-Pi/session.py]]**  
     Object that saves the data of the current session.
   * **webserver.py**  
-    Receives messages from raspi-backend docker and prints them on the website accordingly.
+    Receives and sends messages from and to the raspi-backend docker and prints them on the website accordingly.
 - **Dockerfile**  
   Creates a docker container handling the webserver and the frontend???.
 - **requirements.txt**  
