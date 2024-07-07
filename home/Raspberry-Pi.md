@@ -50,7 +50,8 @@ Files on the Raspberry Pi:
     ???
   * **webserver.html**  
     ???
-  * **[[webserver.py|Home/Raspberry-Pi/webserver.py]]** ???
+  * **webserver.py**  
+    Receives messages from raspi-backend docker and prints them on the website accordingly.
 - **Dockerfile**  
   Creates a docker container handling the webserver and the frontend???.
 - **requirements.txt**  
