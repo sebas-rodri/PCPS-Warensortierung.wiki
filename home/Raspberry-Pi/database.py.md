@@ -1,4 +1,4 @@
-Functions:
+### Functions:
 
 [[_TOC_]]
 
@@ -65,3 +65,7 @@ Closes the database connection.
 ## `emptyAndClose(self)`
 
 Empties all boxes and closes the database connection.
+
+## `if __name__ == "__main__"`
+
+Code that is run on startup of the program.
