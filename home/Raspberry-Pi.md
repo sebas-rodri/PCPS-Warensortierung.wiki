@@ -11,7 +11,8 @@ Files on the Raspberry Pi:
 - src/
   * **[[database.py|Home/Raspberry-Pi/database.py]]**  
     Manages SQLite database operations.
-  * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]** ???
+  * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]**  
+    Receives and forwards messages received from the Arduino.
 - **Dockerfile**  
   Creates a docker container handling ???.
 
