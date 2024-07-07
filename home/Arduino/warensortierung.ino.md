@@ -9,8 +9,8 @@ Functions:
 Assembling a string to send to the Raspberry Pi from a message and a weight.
 
 **Parameters:** 
-- `message`: is either a number representing a command or a character representing an error message.
-- `weight`: is the weight of the packet.
+- `message` (char): is either a number representing a command or a character representing an error message.
+- `weight` (float): is the weight of the packet.
 
 **Returns:** the message and weight assembled into a string. Example: "1/ 059"
 
@@ -47,14 +47,14 @@ Sorting the package into the right box (Box 1 with least weight)
 Declare the threshold for sorting the packages.
 
 **Parameters:**
-- `message`: is the string from which the threshold is to be read.
+- `message` (char*): is the string from which the threshold is to be read.
 
 ## `void sendData(char *message)`
 
 Send Data over TCP connection to Raspberry Pi.
 
 **Parameters:**
-- `message`: is the data to be send.
+- `message` (char*): is the data to be send.
 
 ## `void receiveData()`
 
@@ -65,7 +65,7 @@ Listen for incoming connection requests on port 80 and receive messages.
 Decipher the message received from Raspberry Pi. Handle requests accordingly.
 
 **Parameters:**
-- `message`: is the request to be handled.
+- `message` (char*): is the request to be handled.
 
 ## `void loop()`
 
