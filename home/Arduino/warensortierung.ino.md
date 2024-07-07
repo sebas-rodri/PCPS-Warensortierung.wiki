@@ -1,4 +1,7 @@
-![warensortierung_flussdiagramm](uploads/c7c635ce8e2e129f61d52be96c99d678/warensortierung_flussdiagramm.png)
+The code running on the Arduino.
+
+Outline of the procedure:
+![warensortierung_flussdiagramm](uploads/5d44c4f51ca3121c02bd71bad28de3a2/warensortierung_flussdiagramm.png)
 
 ### Functions:
 
@@ -33,15 +36,17 @@ Reads out the scale.
 
 **Returns:** weight on the scale in gram.
 
-## `void lightBarrier()`
+## `int lightBarrier()`
 
-Checks the light barriers. If a barrier is blocked, send the appropriate message to the Raspberry Pi and listen for further instruction.
+Checks the light barriers.
+
+**Returns**: 0 if light barrier is not triggered, else the negative ID of the full box (-1 or -2).
 
 ## `char sorting()`
 
 Sorting the package into the right box (Box 1 with least weight)
 
-**Returns:** number of box (1 or 2) or sends an error message.
+**Returns:** number of box (1 or 2) or -1 on error.
 
 ## `void assignThreshold(char *message)`
 
