@@ -1,4 +1,4 @@
-![Raspberry_Pi_Flussdiagramm](uploads/913cd6bbf7cef66eb8c6393be02f1941/Raspberry_Pi_Flussdiagramm.png)
+![Raspberry_Pi_Flussdiagramm](uploads/aec1474cbae43e55e64bb3ab35bb391d/Raspberry_Pi_Flussdiagramm.png)
 
 Files on the Raspberry Pi:
 
@@ -6,7 +6,7 @@ Files on the Raspberry Pi:
 
 ## **.gitlab-ci.yml**
 
-Builds and executes the dockers raspi-backend, raspi-robot and
+Builds and executes the dockers raspi-backend and raspi-webserver.
 
 ## raspi-backend
 
@@ -16,7 +16,7 @@ Builds and executes the dockers raspi-backend, raspi-robot and
   * **[[handleRequest.py|Home/Raspberry-Pi/handleRequest.py-(raspi_backend)]]**  
     Receives and forwards messages received from the Arduino.
 - **Dockerfile**  
-  Creates a docker container handling ???.
+  Creates a docker container handling all requests to the Raspberry Pi.
 
 ## raspi-robot
 
@@ -27,10 +27,6 @@ Builds and executes the dockers raspi-backend, raspi-robot and
     Receives messages from raspi-backend docker and forwards commands to the robot.
   * **robot_functions.py**  
     Movements of the robot.
-- **Dockerfile**  
-  Creates a docker container handling the control of the robot.
-- **requirements.txt**  
-  Required libraries to execute code in this docker.
 
 ## raspi-webserver
 
@@ -40,11 +36,9 @@ Builds and executes the dockers raspi-backend, raspi-robot and
       Actual database.
   * templates/
     * **index.html**  
-      Website (includes CSS and Java Script).
+      Frontend (includes CSS and Java Script).
   * **[[session.py|home/Raspberry-Pi/session.py]]**  
     Object that saves the data of the current session.
-  * **webserver.html**  
-    Design of the frontend.
   * **webserver.py**  
     Receives messages from raspi-backend docker and prints them on the website accordingly.
 - **Dockerfile**  
