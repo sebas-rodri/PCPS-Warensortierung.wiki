@@ -1,4 +1,4 @@
-![Raspberry_Pi_Flussdiagramm.png](uploads/b1c6cec9d0f0e144c67cde112e9bf15b/Raspberry_Pi_Flussdiagramm.png)
+![Raspberry_Pi_Flussdiagramm](uploads/913cd6bbf7cef66eb8c6393be02f1941/Raspberry_Pi_Flussdiagramm.png)
 
 Files on the Raspberry Pi:
 
@@ -39,15 +39,9 @@ Builds and executes the dockers raspi-backend, raspi-robot and
   * db/
     * **database.db**  
       Actual database.
-  * scripts/
-    * **main.js**  
-      ??? ist leer
-  * static/css/
-    * **style.css**  
-      ???
   * templates/
     * **index.html**  
-      ???
+      Website (includes CSS and Java Script).
   * **session.py**  
     ???
   * **webserver.html**  
