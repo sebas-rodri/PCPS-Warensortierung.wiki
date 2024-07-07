@@ -41,7 +41,7 @@ Builds and executes the dockers raspi-backend, raspi-robot and
   * templates/
     * **index.html**  
       Website (includes CSS and Java Script).
-  * [[session.py|home/Raspberry-Pi/session.py]]**  
+  * **[[session.py|home/Raspberry-Pi/session.py]]**  
     Object that saves the data of the current session.
   * **webserver.html**  
     Design of the frontend.
