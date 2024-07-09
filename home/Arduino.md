@@ -1,3 +1,5 @@
+Diagram of the circuit:
+
 Files on the Arduino:
 
 - **communication.h**  
