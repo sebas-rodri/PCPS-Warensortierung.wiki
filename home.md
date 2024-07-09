@@ -6,7 +6,7 @@ Sketch of the set up:
 
 Diagram of data and package movement:
 
-
+![movement_diagram](uploads/6c6f275cad6cd5377ce26d77ca6b11fa/movement_diagram.png)
 
 More about the [[Arduino|Home/Arduino]].
 
