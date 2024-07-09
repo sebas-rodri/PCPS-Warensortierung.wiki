@@ -4,7 +4,7 @@ Sort packages up to 500g by their weight into two boxes.
 
 Sketch of the set up:
 
-![Aufbau](uploads/31cbfb37144e3abd8a5405f5892506e7/Aufbau.png)
+![Aufbau](uploads/b4013805644f8672275e877f2f9193e8/Aufbau.png)
 
 Diagram of data and package movement:
 
