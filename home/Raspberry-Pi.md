@@ -1,10 +1,10 @@
-Sketch of the interaction between the files:
-
-![Raspberry_Pi_Flussdiagramm](uploads/95c0bcc0b3d558c62e0b80bb64a9b609/Raspberry_Pi_Flussdiagramm.png)
-
 Files on the Raspberry Pi:
 
 [[_TOC_]]
+
+Sketch of the interaction between the files:
+
+![Raspberry_Pi_Flussdiagramm](uploads/95c0bcc0b3d558c62e0b80bb64a9b609/Raspberry_Pi_Flussdiagramm.png)
 
 ## **.gitlab-ci.yml**
 
