@@ -17,6 +17,10 @@ This file declares an object "Session" with following variables and functions:
 
 # Functions:
 
+## `__init__(self)`
+
+Initializes a new Session object.
+
 ## `start_pause(self)`
 
 Starts or pauses current session.
