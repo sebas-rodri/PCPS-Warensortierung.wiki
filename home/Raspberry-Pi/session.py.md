@@ -2,7 +2,7 @@ This file declares an object "Session" with following variables and functions:
 
 [[_TOC_]]
 
-# Variables:
+# Variables
 
 | Name | Type | Default Initialization | Description |
 |------|------|------------------------|-------------|
@@ -15,7 +15,7 @@ This file declares an object "Session" with following variables and functions:
 | `box2` | int | 0 | number of packages in second box |
 | `threshold` | int | 100 | threshold to sort by |
 
-# Functions:
+# Functions
 
 ## `__init__(self)`
 
