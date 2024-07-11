@@ -1,9 +1,9 @@
 The code running on the Arduino.
 
+[[_TOC_]]
+
 Outline of the procedure:
 ![warensortierung_flussdiagramm](uploads/5d44c4f51ca3121c02bd71bad28de3a2/warensortierung_flussdiagramm.png)
-
-[[_TOC_]]
 
 # Functions
 
