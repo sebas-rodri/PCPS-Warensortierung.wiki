@@ -3,9 +3,9 @@ The code running on the Arduino.
 Outline of the procedure:
 ![warensortierung_flussdiagramm](uploads/5d44c4f51ca3121c02bd71bad28de3a2/warensortierung_flussdiagramm.png)
 
-### Functions
-
 [[_TOC_]]
+
+# Functions
 
 ## `char *assembleData(char message, float weight)`
 
