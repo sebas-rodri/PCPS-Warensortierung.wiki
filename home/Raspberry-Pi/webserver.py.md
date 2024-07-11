@@ -2,7 +2,7 @@ Receives and sends messages from and to the raspi-backend docker and prints them
 
 [[_TOC_]]
 
-# Functions:
+# Functions
 
 ## `index()`:
 
