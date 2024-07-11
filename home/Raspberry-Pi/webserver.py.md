@@ -6,7 +6,9 @@ Receives and sends messages from and to the raspi-backend docker and prints them
 
 ## `index()`:
 
-Renders website.
+Renders a website.
+
+**Returns:** The rendered website.
 
 ## `handle_connect()`:
 
@@ -33,7 +35,7 @@ Placeholder for implementation of further features on disconnection with client.
 Increment the counter of packages in the specified box.
 
 **Parameters:**
-- `box`: ID of box.
+- `box` (str): ID of box.
 
 ## `box1full()`:
 
@@ -60,14 +62,16 @@ Start or pause the active session respectively. Send fitting message to raspi-ba
 Set a new threshold. Send fitting message to raspi-backend.
 
 **Parameters:**
-- `data`: Value of threshold in gram.
+- `data` (int): Value of threshold in gram.
 
 ## `handle_request(message)`:
 
 Decode and handle incoming commands.
 
 **Parameters:**
-- `message`: Message to be decoded.
+- `message` (str): Message to be decoded.
+
+**Returns:** (str) Success or error message.
 
 ## `start_server(self)`:
 
