@@ -36,6 +36,9 @@ Fetches one packet by ID.
 
 - `packet_id` (int): The ID of the packet to fetch.
 
+**Returns:** (int) Row in the table 'packets' 
+
+
 ## `getAll(self, table_name)`
 
 Fetches and prints all data from the specified table.
