@@ -1,4 +1,5 @@
 Diagram of the circuit:
+![arduino_circuit](uploads/21b6850f5aa40af40c4c52ee5a269d8c/arduino_circuit.png)
 
 Files on the Arduino:
 
