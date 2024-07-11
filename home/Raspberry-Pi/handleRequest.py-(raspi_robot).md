@@ -2,9 +2,10 @@ Receives messages from raspi-backend docker and forwards commands to the robot.
 
 [[_TOC_]]
 
+Outline of the procedure:
 ![handleRequest_robot](uploads/ddd7c64480e4e039947fa6dc5fe531f1/handleRequest_robot.png)
 
-# Functions:
+# Functions
 
 ## `__init__(self, host, port)`
 
