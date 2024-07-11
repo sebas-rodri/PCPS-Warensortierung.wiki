@@ -25,6 +25,8 @@ Decode a message and forward command to robot.
 **Parameters:**
 - message (str): The message to be decoded.
 
+**Returns:** (str) Success or error message.
+
 ## `if __name__ == "__main__"`
 
 Code that is run on startup of the program. Initializes own IP address with localhost and port to listen on with 8001.
