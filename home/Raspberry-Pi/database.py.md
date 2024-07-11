@@ -63,6 +63,8 @@ Fetches the count of packets currently in a specific box.
 
 - `box_id` (int): The ID of the box.
 
+**Returns:** (int) The count of packets currently in the box.
+
 ## `emptyBox(self, box_id)`
 
 Deletes all packets from a specific box in the 'packets' table.
