@@ -2,7 +2,7 @@ Manages SQLite database operations.
 
 [[_TOC_]]
 
-# Functions:
+# Functions
 
 ## `__init__(self, db_name)`
 
