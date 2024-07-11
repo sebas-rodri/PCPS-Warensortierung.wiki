@@ -47,7 +47,7 @@ Set box 2 to full.
 
 Set box 1 to empty.
 
-## `box1empty()`:
+## `box2empty()`:
 
 Set box 2 to empty.
 
