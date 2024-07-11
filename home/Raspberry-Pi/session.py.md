@@ -42,3 +42,5 @@ Sends a message.
 * `message` (str): The message to send.
 * `host` (str): The IP address of the intended recipient.
 * `port` (int): Port the intended recipient is listening on.
+
+**Returns:** (str) Response of the recipient.
