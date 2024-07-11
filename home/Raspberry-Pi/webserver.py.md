@@ -1,4 +1,4 @@
-Receives and sends messages from and to the raspi-backend docker and prints them on the website accordingly.
+Receives and sends messages to and from and to the raspi-backend docker and prints them on the website accordingly.
 
 [[_TOC_]]
 
