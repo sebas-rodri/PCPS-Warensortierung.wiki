@@ -3,7 +3,7 @@ The code running on the Arduino.
 [[_TOC_]]
 
 Outline of the procedure:
-![warensortierung_flussdiagramm](uploads/5d44c4f51ca3121c02bd71bad28de3a2/warensortierung_flussdiagramm.png)
+![warensortierung_groß](uploads/ab5ece452b51c13f7d037b19f03ace70/warensortierung_groß.png)
 
 # Functions
 
