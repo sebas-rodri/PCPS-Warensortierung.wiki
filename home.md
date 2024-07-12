@@ -1,6 +1,6 @@
 **Project: Sorting Goods**
 
-Sort packages up to 500g by their weight into two boxes.
+Sort packages up to 100g by their weight into two boxes.
 
 Sketch of the set up:
 ![Aufbau](uploads/d3812aa22778de9ff42826d6747e2633/Aufbau.png)
