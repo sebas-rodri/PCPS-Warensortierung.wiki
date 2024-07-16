@@ -3,10 +3,10 @@
 Sort packages up to 100g by their weight into two boxes.
 
 Sketch of the set up:
-![Aufbau](uploads/d3812aa22778de9ff42826d6747e2633/Aufbau.png)
+![Aufbau](uploads/0e411c6e8e21623cbb527eae3af892ee/Aufbau.png)
 
 Diagram of data and package movement:
-![movement_diagram](uploads/10f8f8c6980366086e19c95d892193d6/movement_diagram.png)
+![movement_diagram](uploads/6b878a80afcfbf7c1124c35416c85de6/movement_diagram.png)
 
 More about the [[Arduino|Home/Arduino]].
 
