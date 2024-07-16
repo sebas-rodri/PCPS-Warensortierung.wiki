@@ -39,9 +39,9 @@ Reads out the scale.
 
 Checks the light barriers.
 
-**Returns**: 0 if light barrier is not triggered, else the negative ID of the full box (-1 or -2).
+**Returns:** 0 if light barrier is not triggered, else the negative ID of the full box (-1 or -2).
 
-## `char sorting()`
+## `int sorting()`
 
 Sorting the package into the right box (Box 1 with least weight)
 
@@ -60,6 +60,12 @@ Send Data over TCP connection to Raspberry Pi.
 
 **Parameters:**
 - `message`: is the data to be send.
+
+## `int checkLight()`
+
+Checks the light barrier and sends message and gives visual output (LED) if triggered.
+
+**Returns:** -1 if triggered, 0 otherwise.
 
 ## `void receiveData()`
 
